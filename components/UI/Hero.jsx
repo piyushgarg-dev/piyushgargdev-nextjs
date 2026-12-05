@@ -75,12 +75,15 @@ const Hero = () => {
                     />
                   </div>
                 </Col>
-                <h2 className="mt-3 mb-3">
-                  <span className={`${classNames.section__subtitle}`}>
-                    Hello !{" "}
-                  </span>
-                  I&apos;m Piyush Garg
-                </h2>
+               <h2 className="mt-3 mb-3 text-center">
+  <span className={`${classNames.section__subtitle}`}>
+    Hello !
+  </span>
+
+  <br className="md:hidden" />
+
+  I'm Piyush Garg
+</h2>
                 <h5 className="mb-4">Fullstack Developer & Instructor</h5>
                 <p id="about-me" className="text-center">
                   Hi there! My name is Piyush Garg and I&rsquo;m a software
