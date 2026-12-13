@@ -26,13 +26,34 @@
   color: rgba(255, 255, 255, 0.852);
 }
 
+.footer__copyright {
+  position: relative;
+}
+
 .footer__copyright p {
   font-size: 0.8rem;
   text-align: center;
 }
 
+.footer__top {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: var(--site-theme-color);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 0.45rem 0.7rem;
+  text-decoration: none;
+}
+
+.footer__top:hover {
+  color: #fff;
+}
+
 @media only screen and (max-width: 768px) {
   .footer__top {
-    display: none;
+    right: 0.5rem;
   }
 }
