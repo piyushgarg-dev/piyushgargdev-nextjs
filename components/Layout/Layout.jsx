@@ -5,6 +5,7 @@ import Footer from "../Footer/Footer";
 const Layout = (props) => {
   return (
     <Fragment>
+      <span id="header" />
       <Header />
       <div>{props.children}</div>
       <Footer />
